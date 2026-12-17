@@ -4,7 +4,7 @@
 
 🌐 **Interactive Architecture Demos:** [fullstackamie.com](https://fullstackamie.com)
 💼 **LinkedIn:** [linkedin.com/in/amie-morales-101b38223](https://linkedin.com/in/amie-morales-101b38223)
-📍 **Location:** Austin, TX *(Open to Remote US, SF, NYC, Chicago, Denver, London & Germany)*
+📍 **Location:** Austin, TX *(Open to Relocation, SF, NYC, Chicago, Denver, London & Germany)*
 📫 **Email:** xamiemmorales@gmail.com
 
 ---
